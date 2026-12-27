@@ -4,7 +4,9 @@ aion:
       path: "large_language_mayhem.agent:build_graph"
       name: "Large Language Mayhem"
       version: "1.0.0"
-      description: "Ask about Large Language Mayhem and get help with the arenas, modes, player controls, cards and credits."
+      description: "Play Large Language Mayhem with /play and ask about the arenas, modes, player controls, cards and credits."
+      enabled_extensions:
+        - "https://docs.aion.to/a2a/extensions/aion/welcome-message/1.0.0"
       input_modes: ["text"]
       output_modes: ["text"]
       configuration:
@@ -18,6 +20,8 @@ aion:
           description: "Explain the rules, give control tips and credit the original developers."
           tags: ["game", "guide", "large-language-mayhem"]
           examples:
+            - "/play"
             - "How do I add a computer player?"
             - "How do I shove or use a card?"
             - "Who made this game and where is it on GitHub?"
+            - "/github"

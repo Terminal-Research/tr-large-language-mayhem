@@ -81,10 +81,12 @@ and conversation handling.
 
 ### Subtask B — Package the game (status: done)
 
+- Commit ID: 0d4ac81e848583aff498060ee5613a0d57047f8e
+
 Include only the runtime web files, identify the upstream revision and preserve the license.
 Use the static browser client with no matchmaking or Netlify dependency. Keep local sound effects.
 
-### Subtask C — Serve the signed-in game from chat (status: not started)
+### Subtask C — Serve the signed-in game from chat (status: done)
 
 Register the game routes and resolve an interactive play link from the deployed agent.
 Test caller checks on every asset, confinement to the game directory and link availability.
@@ -124,3 +126,9 @@ append new ones. For each resolution, record the decision here before marking th
 
 The agent returns an interactive proxy URL. The browser loads the local game files, so a play session
 can continue without model calls. The game guide is available independently of link discovery.
+
+**2026-12-27 — How can a player open the game before asking a question?**
+
+Respond to the verified Aion welcome request with a play link and a short introduction. Give real
+questions precedence. The `/play` and `/github` commands also work without model calls. The game
+route accepts signed-in accounts and rejects guests even when the user opens an asset directly.
