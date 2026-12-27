@@ -88,10 +88,12 @@ Use the static browser client with no matchmaking or Netlify dependency. Keep lo
 
 ### Subtask C — Serve the signed-in game from chat (status: done)
 
+- Commit ID: d8d386c5a178c51b7df16948002b29b5e2dc9575
+
 Register the game routes and resolve an interactive play link from the deployed agent.
 Test caller checks on every asset, confinement to the game directory and link availability.
 
-### Subtask D — Verify the local player experience (status: not started)
+### Subtask D — Verify the local player experience (status: done)
 
 Add repeatable Playwright checks, run the installed SDK's validation and document local and hosted use.
 
