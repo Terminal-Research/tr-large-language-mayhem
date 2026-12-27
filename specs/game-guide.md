@@ -2,7 +2,7 @@
 name: Large Language Mayhem game and discussion agent
 date_created: 2026-12-27
 date_started: 2026-12-27
-date_completed: <incomplete>
+date_completed: 2026-12-27
 date_updated: 2026-12-27
 ---
 
@@ -60,6 +60,17 @@ the spec. Append new notes and link to relevant sections.
 
 The commits below record the implementation and its validation.
 
+**Local verification on 2026-12-27**
+
+- 23 tests passed from a clean Git export, including 2 Chromium tests through the mounted game routes.
+  Started Survival and jumped, then added a computer, voted on an arena and paused a two-player Knockout match.
+- The SDK validated the manifest locally. The running SDK proxy advertised `large-language-mayhem`,
+  served the health check and rejected unsigned requests to the page and script with HTTP 403.
+  The chat CLI returned the upstream link and the expected message when no proxy address was available.
+- Checked the source archive and wheel against the Python modules, guide, web files and license.
+- Tests used a mock model and simulated signed-in account evidence. Live model access and hosted
+  sign-in require the target deployment and were outside the local checks.
+
 [[SPEC-INSTRUCTION]]
 Freely edit and reorder the plan while all tasks are not started. Mark the first task in progress when
 implementation starts. Thereafter append new tasks, preserve existing entries and update statuses in place.
@@ -94,6 +105,8 @@ Register the game routes and resolve an interactive play link from the deployed 
 Test caller checks on every asset, confinement to the game directory and link availability.
 
 ### Subtask D — Verify the local player experience (status: done)
+
+- Commit ID: 3701b66a1356495b7ae1b13cf17ff13fc503cc36
 
 Add repeatable Playwright checks, run the installed SDK's validation and document local and hosted use.
 
