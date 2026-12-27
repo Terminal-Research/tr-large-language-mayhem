@@ -1,0 +1,23 @@
+aion:
+  agents:
+    large-language-mayhem:
+      path: "large_language_mayhem.agent:build_graph"
+      name: "Large Language Mayhem"
+      version: "1.0.0"
+      description: "Ask about Large Language Mayhem and get help with the arenas, modes, player controls, cards and credits."
+      input_modes: ["text"]
+      output_modes: ["text"]
+      configuration:
+        model:
+          type: llm
+          default: "deepseek/deepseek-v4.1-flash-1214"
+          description: "Model for answering game questions from the bundled guide."
+      skills:
+        - id: game-guide
+          name: "Large Language Mayhem guide"
+          description: "Explain the rules, give control tips and credit the original developers."
+          tags: ["game", "guide", "large-language-mayhem"]
+          examples:
+            - "How do I add a computer player?"
+            - "How do I shove or use a card?"
+            - "Who made this game and where is it on GitHub?"

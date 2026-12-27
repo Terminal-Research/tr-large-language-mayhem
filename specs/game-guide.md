@@ -1,7 +1,7 @@
 ---
 name: Large Language Mayhem game and discussion agent
 date_created: 2026-12-27
-date_started: <unknown>
+date_started: 2026-12-27
 date_completed: <incomplete>
 date_updated: 2026-12-27
 ---
@@ -72,7 +72,7 @@ Backfill or correct only commit metadata without rewriting history.
 
 **Phase 1 — Ship the guide and playable client**
 
-### Subtask A — Build the discussion agent (status: not started)
+### Subtask A — Build the discussion agent (status: done)
 
 Configure the SDK and LangGraph factory, add a repository-based guide and test per-request model choices
 and conversation handling.

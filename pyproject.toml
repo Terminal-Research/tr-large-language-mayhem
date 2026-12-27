@@ -1,0 +1,44 @@
+[project]
+name = "tr-large-language-mayhem"
+version = "1.0.0"
+description = "Large Language Mayhem game and guide for Aion"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "aionto-sdk[langgraph-server] @ git+https://github.com/Terminal-Research/aion-python-sdk.git@7d9d977f1b9f7d24fb0aed202fb2b2d21add8a80",
+    "fastapi>=0.115.2,<1",
+    "langchain-core>=1,<2",
+    "langgraph>=1,<2",
+]
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{ include = "large_language_mayhem" }]
+include = [
+    { path = "large_language_mayhem/guide.md", format = ["sdist", "wheel"] },
+    { path = "large_language_mayhem/web", format = ["sdist", "wheel"] },
+]
+
+[tool.poetry.group.test]
+optional = true
+
+[tool.poetry.group.test.dependencies]
+pytest = ">=8,<10"
+pytest-asyncio = ">=1,<2"
+httpx = ">=0.28.1,<0.29"
+pyyaml = ">=6,<7"
+
+[tool.poetry.group.browser]
+optional = true
+
+[tool.poetry.group.browser.dependencies]
+playwright = ">=1.58,<2"
+uvicorn = ">=0.30,<1"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
